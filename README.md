@@ -33,7 +33,7 @@ Random Forest (sensor model)               second model (channel model)
                       |
         Normal / Suspicious / High risk
                       |
-          simulated response + dashboard
+          establishing secure communication
 ```
 
 Put the flowchart image in `docs/` and link it here: `![Flowchart](docs/flowchart.png)`
